@@ -1,0 +1,322 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Impact, sans-serif;
+  background: #f3f2ec;
+  color: black;
+}
+
+.pemisah {
+    border: none;
+    width: 100%;
+    height: 1px;
+    background-color: #c6f432;
+    margin: 40px o;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: black;
+  color: #c6f432;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar h2 {
+  font-size: 20px;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-menu a {
+  color: #c6f432;
+  text-decoration: none;
+}
+
+/* KATALOG */
+
+.catalog-hero {
+  background: black;
+  color: #c6f432;
+  text-align: left;
+  margin-top: 45px;
+  padding: 100px 20px;
+}
+
+.catalog-hero h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.catalog {
+  padding: 60px 7%;
+}
+
+.catalog h2 {
+  font-size: 28px;
+}
+
+.section-desc {
+  color: #777;
+  margin: 10px 0 30px;
+}
+
+.destination-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  align-items: stretch;
+}
+
+.destination-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px #00000015;
+  transition: 0.2s;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.destination-card:hover {
+  transform: translateY(-5px);
+}
+
+.destination-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-content span {
+  font-size: 11px;
+  color: #888;
+  letter-spacing: 1px;
+}
+
+.card-content h3 {
+  margin: 10px 0;
+  font-size: 21px;
+}
+
+.card-content p {
+  color: #777;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.card-content a {
+  color: #202630;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+/* DETAIL DESTINASI */
+
+.detail {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 25px;
+}
+
+.detail-hero {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+}
+
+.breadcrumb {
+  margin: 20px 0;
+  color: #777;
+  font-size: 13px;
+}
+
+.breadcrumb a {
+  color: #777;
+  text-decoration: none;
+}
+
+.detail-intro h1 {
+  font-size: 65px;
+  margin-bottom: 5px;
+}
+
+.detail-intro p {
+  color: #777;
+  line-height: 1.7;
+  max-width: 750px;
+}
+
+.travel-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 30px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.travel-info span {
+  font-size: 11px;
+  font-weight: bold;
+  color: #777;
+}
+
+.travel-info h3 {
+  font-size: 23px;
+  margin-top: 8px;
+}
+
+.activities {
+  padding: 30px 0;
+}
+
+.activities h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.activity-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.activity-container h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.activity-container p {
+  color: #777;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.travel-tip {
+  background: #f5d000;
+  padding: 20px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+/* FOOTER */
+
+footer {
+  background: black;
+  color: #c6f432;
+  padding: 30px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+footer h3 {
+  color: #c6f432;
+}
+
+/* RESPONSIVE HP */
+
+@media screen and (max-width: 600px) {
+
+  .navbar {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .nav-menu {
+    width: 100%;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .catalog-hero {
+    padding: 65px 15px;
+  }
+
+  .catalog-hero h1 {
+    font-size: 28px;
+  }
+
+  .catalog {
+    padding: 35px 18px;
+  }
+
+  .destination-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .destination-card img {
+    height: 120px;
+  }
+
+  .card-content {
+    padding: 12px;
+  }
+
+  .card-content h3 {
+    font-size: 16px;
+  }
+
+  .card-content p {
+    font-size: 12px;
+  }
+
+  .detail {
+    padding: 20px 15px;
+  }
+
+  .detail-hero {
+    height: 210px;
+  }
+
+  .detail-intro h1 {
+    font-size: 42px;
+  }
+
+  .travel-info {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .activity-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}

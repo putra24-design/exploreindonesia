@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+}
+
+.pemisah {
+    border: none;
+    width: 100%;
+    height: 1px;
+    background-color: #c6f432;
+    margin: 40px o;
+}
+
+/*pengaturan navbar*/
+
+.nav {
+  background: black;
+  color: #c6f432;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.nav a {
+    font-family: Impact, sans-serif;
+    color:#c6f432;
+    text-decoration: none;
+}
+
+.footer {
+    background-color: #c6f432;
+    font-family: Impact, sans-serif;
+    font-size: 15px;
+    text-align: left;
+    padding: 8px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 40px;
+}
+
+.hero-text {
+    margin-top: 45px;
+    flex: 1;
+}
+
+/*pengaturan font*/
+
+.teks-kecil-hitam {
+    font-family: Impact, sans-serif;
+    color: black;
+    text-decoration: none;
+}
+.teks-kecil-ijo {
+    margin-left: 10px;
+    font-family: Impact, sans-serif;
+    color: #c6f432;
+    text-decoration: none;
+}
+
+
+.hero-text h2 {
+    font-family: Impact, sans-serif;
+    font-size: 65px;
+    color: #c6f432;
+    background-color: black;
+    padding: 10px;
+}
+
+/*pengaturan gambar*/
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.category-card {
+    border-radius: 8px;
+    overflow: hidden;
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+
+    box-shadow: 0 0 12px #c6f432;
+    transition: 0.2s ease;
+}
+
+.category-card:active {
+    box-shadow: none;
+    transform: scale(0.97);
+    transition: 0.1s;
+}
+
+/*Tampilan HP*/
+@media screen and (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+        text-align: left;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h2 {
+        font-size: 40px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .kategori {
+        padding: 15px;
+    }
+
+    .kategori-kontainer {
+        flex: column;
+        padding: 20px;
+        gap: 20px;
+        text-align: left;
+    }
+
+    .kartu-kategori {
+        border-radius: 10px;
+    }
+
+    .kartu-kategori img {
+        width: 100%;
+        height: 120px;
+        object-fit: cover;
+    }
+
+    .kartu-kategori h3 {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+.konten-deskripsi-wisata {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 40px;
+}
+
+.judul-discover-indonesia {
+    font-family: Impact, sans-serif;
+    font-size: 30px;
+    color: #c6f432;
+    padding: 20px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text-kedua {
+    font-family: Impact, sans-serif;
+    font-size: 20px;
+    color: #c6f432;
+}
+
+.kategori-kontainer {
+    font-family: Impact, sans-serif;
+    font-size: 30px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 25px;
+    color: #c6f432;
+}
+
+.kartu-kategori {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.kartu-kategori img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    text-decoration: none;
+}
+
+.kartu-kategori h3 {
+    padding: 10px;
+    color: #c6f432;
+    text-decoration: none;
+}
